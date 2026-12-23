@@ -1,0 +1,38 @@
+{
+  "configVersion": 3,
+  "ads": {
+    "day1": {
+      "count": 3,
+      "guard": 0,
+      "seconds": 0
+    },
+    "day2to3": {
+      "count": 2,
+      "guard": 1,
+      "seconds": 60
+    },
+    "day4to7": {
+      "count": 2,
+      "guard": 0,
+      "seconds": 0
+    },
+    "day8": {
+      "count": 2,
+      "guard": 0,
+      "seconds": 0
+    }
+  },
+  "beginner": {
+    "openMissionAfterTutorial": false,
+    "showFirstMatchGuide": true,
+    "suppressShopBeforeFirstMatch": true,
+    "suppressGachaAttention": true,
+    "unlockLoginDay": 3,
+    "shineCharmAfterFirstMatch": true,
+    "shineCharmDaily": true,
+    "showHomeMission": true,
+    "homeMissionOrder": [2, 3, 10, 4, 5, 11, 6, 12, 7, 8, 9],
+    "skipUnavailableCharmMission": true,
+    "shineCharmAfterCooldown": true
+  }
+}
